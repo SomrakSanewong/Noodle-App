@@ -1,0 +1,111 @@
+/* ส่วนหลักของ Navbar */
+.navbar {
+  background-color: #000;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 1rem;
+  height: 64px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* การจัดกลุ่มซ้าย-ขวา */
+.nav-left,
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+/* ด้านซ้าย (☰ และเมนู dropdown) */
+.nav-left {
+  flex: 1;
+  position: relative;
+}
+
+.menu-toggle {
+  font-size: 15px;
+  cursor: pointer;
+  padding: 8px 12px;
+  background-color: #fff;
+  color: #000;
+  border-radius: 6px;
+  user-select: none;
+  transition: background-color 0.2s ease;
+}
+
+.menu-toggle:hover {
+  background-color: #ddd;
+}
+
+/* เมนู dropdown เมื่อกด ☰ */
+.dropdown-profile {
+  position: absolute;
+  top: 70px;
+  left: 0;
+  background: #fff;
+  color: #000;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  padding: 10px;
+  z-index: 999;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 180px;
+}
+
+.dropdown-profile a,
+.dropdown-profile button {
+  background: none;
+  border: none;
+  font-size: 15px;
+  text-align: left;
+  padding: 8px 12px;
+  cursor: pointer;
+  color: #000;
+  transition: background-color 0.2s ease;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+.dropdown-profile a:hover,
+.dropdown-profile button:hover {
+  background-color: #f0f0f0;
+}
+
+/* เมนูฝั่งขวา */
+.nav-right {
+  flex: 2;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+}
+
+/* ลิงก์เมนู */
+.nav-link {
+  color: #fff;
+  text-decoration: none;
+  border: 1px solid #fff;
+  padding: 6px 16px;
+  border-radius: 20px;
+  transition: all 0.3s ease;
+  font-size: 0.95rem;
+}
+
+.nav-link:hover {
+  background-color: #fff;
+  color: #000;
+  transform: scale(1.05);
+}
+
+.nav-link.active {
+  background-color: #fff;
+  color: #000;
+  font-weight: bold;
+  border-color: #fff;
+}

@@ -1,0 +1,134 @@
+.menus-container {
+  padding: 20px;
+  text-align: center;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.menus-container h1 {
+  font-size: 2.2rem;
+  margin-bottom: 25px;
+  color: #b2569f;
+}
+
+.top-buttons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.menu-section {
+  margin-bottom: 40px;
+}
+
+.menu-section h2 {
+  font-size: 28px;
+  margin-bottom: 15px;
+  color: #333;
+  border-bottom: 2px solid red;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+.menu-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.menu-card {
+  background-color: #fff;
+  border: 1px solid #ddd;
+  width: 250px;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  text-align: left;
+}
+
+.menu-img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.menu-actions {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.edit-btn {
+  padding: 6px 12px;
+  background-color: #ff4d4d;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: bold;
+  flex: 1;
+}
+
+.edit-btn:hover {
+  background-color: #e60000;
+}
+
+.delete-btn {
+  padding: 6px 12px;
+  background-color: #aaa;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: bold;
+  flex: 1;
+}
+
+.delete-btn:hover {
+  background-color: #888;
+}
+
+.view-all-btn {
+  margin-top: 15px;
+  padding: 8px 16px;
+  background-color: #000;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+
+.view-all-btn:hover {
+  background-color: #333;
+}
+
+.toggle-btn {
+  padding: 6px 10px;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  margin-left: 5px;
+}
+
+.toggle-btn.close {
+  background-color: #e74c3c; 
+}
+
+.toggle-btn.open {
+  background-color: #2ecc71; 
+}
+
+.soldout-tag {
+  font-size: 14px;
+  color: red;
+  font-weight: normal;
+  margin-left: 5px;
+}

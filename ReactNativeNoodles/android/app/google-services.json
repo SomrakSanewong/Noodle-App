@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "576031779376",
+    "project_id": "noodles-c2a23",
+    "storage_bucket": "noodles-c2a23.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:576031779376:android:e76e5f565e0b4094bcdbf5",
+        "android_client_info": {
+          "package_name": "com.noodles3"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCDDY4cRWrxLGx6R4TRnMbDAj5ESlKVJmQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
